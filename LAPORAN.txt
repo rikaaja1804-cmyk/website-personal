@@ -1,0 +1,25 @@
+LAPORAN SINGKAT WEBSITE DINAMIS
+
+Nama: Sweet Nastar
+Tema: Toko kue homemade
+Jenis: Landing page / katalog toko online front-end
+
+Tujuan:
+Memperkenalkan produk Sweet Nastar dan memudahkan pelanggan mencari produk, memasukkan produk ke keranjang, serta mengirim pesanan melalui WhatsApp.
+
+Fitur:
+1. Lima halaman: Beranda, Tentang, Produk, Galeri, dan Kontak.
+2. Katalog produk dinamis berbasis JavaScript.
+3. Pencarian, filter kategori, dan pengurutan produk.
+4. Keranjang belanja dengan tambah/kurang/hapus produk dan kalkulasi total.
+5. Penyimpanan keranjang di localStorage.
+6. Checkout melalui WhatsApp.
+7. Dark mode tersimpan.
+8. Navigasi mobile dan formulir kontak.
+9. Layout responsif dan efek hover.
+
+Teknologi:
+HTML5, CSS3 (Grid/Flexbox), JavaScript, dan localStorage.
+
+Batasan:
+Versi ini belum memakai backend/database. Data produk diubah melalui array JavaScript. Nomor WhatsApp dan informasi bisnis perlu diganti sebelum dipublikasikan.
